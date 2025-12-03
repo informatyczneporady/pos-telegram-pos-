@@ -1,0 +1,12 @@
+name = "telegrampos-worker"
+main = "worker/index.ts"
+compatibility_date = "2025-12-03"
+type = "javascript"
+
+[triggers]
+  rate = 1
+
+[d1_databases]
+bindings = [
+  { name = "TELEGRAMPOS_DB", database_name = "telegrampos_db" }
+]
